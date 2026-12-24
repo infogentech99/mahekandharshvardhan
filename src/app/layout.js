@@ -17,7 +17,7 @@ export const metadata= {
 
   openGraph: {
     title: "Mahek & Harshvardhan",
-    description: "Join as they begin their forever. 23, 24 & 26 January 2027",
+    description: "A beautiful new chapter unfolds - and we'd love to have you there",
     url: "https://mahekandharshvardhan-new.vercel.app/",
     siteName: "InviteArc",
     images: [
@@ -35,7 +35,7 @@ export const metadata= {
   twitter: {
     card: "summary_large_image",
     title: "Mahek & Harshvardhan",
-    description: "Join as they begin their forever. 23, 24 & 26 January 2027",
+    description: "A beautiful new chapter unfolds - and we'd love to have you there",
     images: ["/og.jpg"],
   },
 
